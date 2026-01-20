@@ -1,0 +1,8 @@
+C:\Users\shchu\source\repos\PR_9\PR_9\bin\Debug\PR_9.exe.config
+C:\Users\shchu\source\repos\PR_9\PR_9\bin\Debug\PR_9.exe
+C:\Users\shchu\source\repos\PR_9\PR_9\bin\Debug\PR_9.pdb
+C:\Users\shchu\source\repos\PR_9\PR_9\obj\Debug\PR_9.csproj.AssemblyReference.cache
+C:\Users\shchu\source\repos\PR_9\PR_9\obj\Debug\PR_9.csproj.CoreCompileInputs.cache
+C:\Users\shchu\source\repos\PR_9\PR_9\obj\Debug\PR_9.exe
+C:\Users\shchu\source\repos\PR_9\PR_9\obj\Debug\PR_9.pdb
+C:\Users\shchu\source\repos\PR_9\PR_9\obj\Debug\PR_9.exe.config
